@@ -1,0 +1,11 @@
+{
+  "appId": "edu.upsi.upsiconnectplus",
+  "appName": "UPSIConnect+",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "always",
+    "allowsLinkPreview": false,
+    "handleApplicationURL": true
+  }
+}
