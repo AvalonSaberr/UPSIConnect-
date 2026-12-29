@@ -1,0 +1,328 @@
+{
+  "modelVersion": "2.0.0-neural-hybrid",
+  "trainedAt": "2026-10-28T07:12:18.503Z",
+  "architecture": "Calibrated Hybrid Neural-MLP (48-ReLU) + L2 Softmax Logistic Regression + Multinomial NB + Subword TF-IDF",
+  "audit": {
+    "rawTotal": 859,
+    "cleanTotal": 825,
+    "missingTargetCount": 0,
+    "missingTextCount": 0,
+    "invalidIntentCount": 0,
+    "duplicatesRemoved": 34,
+    "numIntents": 31,
+    "intentCounts": {
+      "stress_anxiety": 36,
+      "fitness_ranks": 33,
+      "sleep_hygiene": 32,
+      "time_eisenhower": 32,
+      "hydration": 31,
+      "pomodoro_minigames": 30,
+      "campus_emergency": 27,
+      "nutrition_budget": 27,
+      "campus_recreation": 26,
+      "motivation": 28,
+      "exam_recall": 33,
+      "homesickness": 26,
+      "group_work": 26,
+      "student_finance": 26,
+      "social_hub": 28,
+      "screen_fatigue": 28,
+      "presentation_practicum": 29,
+      "accessibility_music": 26,
+      "timetable_schedule": 26,
+      "calendar_myguru": 25,
+      "coins_shop": 27,
+      "quests_achievements": 27,
+      "mindfulness_journal": 26,
+      "campus_faculties_colleges": 26,
+      "analytics_backup": 24,
+      "greeting": 22,
+      "gratitude": 19,
+      "farewell": 19,
+      "bot_identity": 22,
+      "positive_mood": 20,
+      "crisis_support": 18
+    },
+    "langCounts": {
+      "en": 354,
+      "bm": 302,
+      "manglish": 169
+    }
+  },
+  "benchmarkSummary": {
+    "trainCount": 547,
+    "valCount": 139,
+    "testCount": 139,
+    "languageIdAccuracy": 0.9281,
+    "avgInferenceLatencyMs": 0.0542,
+    "winningModel": {
+      "name": "Calibrated Neural-Linear-Bayes Ensemble (T=0.6)",
+      "valAccuracy": 0.9065,
+      "valMacroF1": 0.9023,
+      "testAccuracy": 0.8273,
+      "testAccuracy95CI": [
+        0.7626,
+        0.8849
+      ],
+      "testMacroPrecision": 0.8571,
+      "testMacroRecall": 0.8285,
+      "testMacroF1": 0.8203,
+      "testMacroF195CI": [
+        0.7311,
+        0.8751
+      ],
+      "testLogLoss": 0.6244,
+      "testECE": 0.0972
+    },
+    "modelComparison": [
+      {
+        "name": "Majority Prior Baseline",
+        "valAccuracy": 0.036,
+        "valMacroF1": 0.0022,
+        "testAccuracy": 0.036,
+        "testAccuracy95CI": [
+          0.0072,
+          0.0719
+        ],
+        "testMacroPrecision": 0.0012,
+        "testMacroRecall": 0.0323,
+        "testMacroF1": 0.0022,
+        "testMacroF195CI": [
+          0.0005,
+          0.0043
+        ],
+        "testLogLoss": 3.4304,
+        "testECE": 0.0116
+      },
+      {
+        "name": "Subword TF-IDF Cosine Centroid",
+        "valAccuracy": 0.9353,
+        "valMacroF1": 0.9295,
+        "testAccuracy": 0.8417,
+        "testAccuracy95CI": [
+          0.777,
+          0.8993
+        ],
+        "testMacroPrecision": 0.8624,
+        "testMacroRecall": 0.843,
+        "testMacroF1": 0.8313,
+        "testMacroF195CI": [
+          0.7471,
+          0.8853
+        ],
+        "testLogLoss": 0.8245,
+        "testECE": 0.1801
+      },
+      {
+        "name": "Multinomial Naive Bayes (alpha=0.8)",
+        "valAccuracy": 0.9137,
+        "valMacroF1": 0.9113,
+        "testAccuracy": 0.8273,
+        "testAccuracy95CI": [
+          0.7554,
+          0.8921
+        ],
+        "testMacroPrecision": 0.8324,
+        "testMacroRecall": 0.8258,
+        "testMacroF1": 0.8077,
+        "testMacroF195CI": [
+          0.7285,
+          0.8614
+        ],
+        "testLogLoss": 0.6364,
+        "testECE": 0.0658
+      },
+      {
+        "name": "Multinomial Logistic Regression (l2=0.0015)",
+        "valAccuracy": 0.8417,
+        "valMacroF1": 0.8403,
+        "testAccuracy": 0.8201,
+        "testAccuracy95CI": [
+          0.7554,
+          0.8777
+        ],
+        "testMacroPrecision": 0.8547,
+        "testMacroRecall": 0.8204,
+        "testMacroF1": 0.8146,
+        "testMacroF195CI": [
+          0.7233,
+          0.8653
+        ],
+        "testLogLoss": 0.6309,
+        "testECE": 0.0529
+      },
+      {
+        "name": "2-Layer Neural MLP (hidden=48)",
+        "valAccuracy": 0.8921,
+        "valMacroF1": 0.8804,
+        "testAccuracy": 0.8129,
+        "testAccuracy95CI": [
+          0.7482,
+          0.8777
+        ],
+        "testMacroPrecision": 0.8273,
+        "testMacroRecall": 0.807,
+        "testMacroF1": 0.8012,
+        "testMacroF195CI": [
+          0.7144,
+          0.8525
+        ],
+        "testLogLoss": 0.7108,
+        "testECE": 0.0561
+      },
+      {
+        "name": "Calibrated Neural-Linear-Bayes Ensemble (T=0.6)",
+        "valAccuracy": 0.9065,
+        "valMacroF1": 0.9023,
+        "testAccuracy": 0.8273,
+        "testAccuracy95CI": [
+          0.7626,
+          0.8849
+        ],
+        "testMacroPrecision": 0.8571,
+        "testMacroRecall": 0.8285,
+        "testMacroF1": 0.8203,
+        "testMacroF195CI": [
+          0.7311,
+          0.8751
+        ],
+        "testLogLoss": 0.6244,
+        "testECE": 0.0972
+      }
+    ],
+    "sliceMetrics": {
+      "en": {
+        "count": 58,
+        "accuracy": 0.7931,
+        "macroF1": 0.7668,
+        "logLoss": 0.7718
+      },
+      "bm": {
+        "count": 50,
+        "accuracy": 0.8,
+        "macroF1": 0.7548,
+        "logLoss": 0.7093
+      },
+      "manglish": {
+        "count": 31,
+        "accuracy": 0.9355,
+        "macroF1": 0.914,
+        "logLoss": 0.2116
+      }
+    },
+    "topConfusions": [
+      {
+        "actual": "bot_identity",
+        "predicted": "greeting",
+        "count": 2
+      },
+      {
+        "actual": "stress_anxiety",
+        "predicted": "screen_fatigue",
+        "count": 1
+      },
+      {
+        "actual": "fitness_ranks",
+        "predicted": "sleep_hygiene",
+        "count": 1
+      },
+      {
+        "actual": "fitness_ranks",
+        "predicted": "campus_recreation",
+        "count": 1
+      },
+      {
+        "actual": "pomodoro_minigames",
+        "predicted": "time_eisenhower",
+        "count": 1
+      },
+      {
+        "actual": "campus_emergency",
+        "predicted": "campus_faculties_colleges",
+        "count": 1
+      },
+      {
+        "actual": "nutrition_budget",
+        "predicted": "campus_faculties_colleges",
+        "count": 1
+      },
+      {
+        "actual": "campus_recreation",
+        "predicted": "accessibility_music",
+        "count": 1
+      }
+    ],
+    "stressTest": [
+      {
+        "query": "i keep procrastnating and cant focuss on my essay help",
+        "expected": "pomodoro_minigames",
+        "predicted": "pomodoro_minigames",
+        "confidence": 0.7879,
+        "passed": true
+      },
+      {
+        "query": "weh kepala serabut gila esok kena hantar 3 assg serentak",
+        "expected": "stress_anxiety",
+        "predicted": "stress_anxiety",
+        "confidence": 0.948,
+        "passed": true
+      },
+      {
+        "query": "mcm mana nak upload pdf jadual kelas unisis dlm app?",
+        "expected": "timetable_schedule",
+        "predicted": "timetable_schedule",
+        "confidence": 0.9886,
+        "passed": true
+      },
+      {
+        "query": "bila tarikh final exam dgn cuti midsem kat myguru?",
+        "expected": "calendar_myguru",
+        "predicted": "calendar_myguru",
+        "confidence": 0.9887,
+        "passed": true
+      },
+      {
+        "query": "cara kumpul upsi coins utk beli diamond frame kat shop",
+        "expected": "coins_shop",
+        "predicted": "coins_shop",
+        "confidence": 0.9971,
+        "passed": true
+      },
+      {
+        "query": "mata pedih ngadap skrin laptop buat coding seharian",
+        "expected": "screen_fatigue",
+        "predicted": "screen_fatigue",
+        "confidence": 0.9842,
+        "passed": true
+      },
+      {
+        "query": "groupmate langsung bluetick tak buat kerja free rider betul",
+        "expected": "group_work",
+        "predicted": "group_work",
+        "confidence": 0.9796,
+        "passed": true
+      },
+      {
+        "query": "xleh tido malam asyik terjaga pukul 3 pagi insomia",
+        "expected": "sleep_hygiene",
+        "predicted": "sleep_hygiene",
+        "confidence": 0.9805,
+        "passed": true
+      },
+      {
+        "query": "kat mana unit kaunseling bitarasiswa atau klinik pku ksaj?",
+        "expected": "campus_emergency",
+        "predicted": "campus_emergency",
+        "confidence": 0.9933,
+        "passed": true
+      },
+      {
+        "query": "takut menggigil nak present microteaching latihan mengajar esok",
+        "expected": "presentation_practicum",
+        "predicted": "presentation_practicum",
+        "confidence": 0.986,
+        "passed": true
+      }
+    ]
+  }
+}
