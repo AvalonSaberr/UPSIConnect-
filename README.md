@@ -1,6 +1,11 @@
 # 🎓 UPSIConnect+ 
 ### *Student Wellness & Productivity Hub*
 
+🌐 **Live Website:** [https://upsiconnect-plus.onrender.com](https://upsiconnect-plus.onrender.com)  
+📦 **Project ZIP Archives (Releases):** [v1.0.0 Releases](https://github.com/AvalonSaberr/UPSIConnect-/releases/tag/v1.0.0)
+
+> *Note: Hosted on Render's free tier — if the site hasn't been visited recently, the first load may take ~30 seconds to wake up.*
+
 **UPSIConnect+** is a gamified web application specially designed for students of **Universiti Pendidikan Sultan Idris (UPSI)**. Inspired by modern minimalist design, **UPSIConnect+** targets common university challenges such as academic burnout, chronic sleep deprivation, procrastination, poor hydration, and mental stress.
 
 ---
